@@ -1,66 +1,53 @@
+<div align="center">
+
 # SunnyCapturer Translations
 
-SunnyCapturer translations `*.ts` files
+**Interface translation files (`*.ts`) for the SunnyCapturer screenshot series.**
 
+[简体中文](README.zh_CN.md) · **English**
 
+<img src="https://img.shields.io/badge/status-archived-inactive" alt="Archived" />
+<a href="https://hosted.weblate.org/engage/sunnycapturer/"><img src="https://hosted.weblate.org/widget/sunnycapturer/sunnycapturer/svg-badge.svg" alt="Translation status" /></a>
+<img src="https://img.shields.io/badge/formats-Qt%20Linguist%20.ts-41CD52" alt="Qt Linguist" />
 
-<a href="https://hosted.weblate.org/engage/sunnycapturer/">
-<img src="https://hosted.weblate.org/widget/sunnycapturer/sunnycapturer/open-graph.png" alt="翻译状态" />
-</a>
+</div>
 
+> **This repository is archived.** The translation files are kept for reference; the SunnyCapturer series itself is no longer developed.
 
+## Overview
 
-<a href="https://hosted.weblate.org/engage/sunnycapturer/">
-<img src="https://hosted.weblate.org/widget/sunnycapturer/sunnycapturer/multi-auto.svg" alt="翻译状态" />
-</a>
+Each `*.ts` file holds the Qt Linguist strings for one locale of the SunnyCapturer interface — menus, settings pages, capture toolbar tooltips and dialogs. The files use the Qt TS 2.1 format and cover 35 locales, from `ar.ts` to `zh_tw.ts`.
 
+Translation work was coordinated on Weblate: <https://hosted.weblate.org/engage/sunnycapturer/>
 
+<a href="https://hosted.weblate.org/engage/sunnycapturer/"><img src="https://hosted.weblate.org/widget/sunnycapturer/sunnycapturer/multi-auto.svg" alt="Translation status per language" /></a>
 
+## Editing a translation
 
+- Open the file with a plain-text editor or [Qt Linguist](https://github.com/lelegard/qtlinguist-installers/releases).
+- Put the translated text between `<translation>` and `</translation>`; keep the `<source>` element untouched.
+- Once a file is complete it is compiled into the next build; the compiled `*.qm` files are generated with `lrelease`.
 
-## Introduce
+## Languages
 
->
-> If you are interested, you can help with the internationalisation of this project!
+`ar` `bg` `cs` `da` `de` `el` `en_gb` `en_us` `es` `fi` `fr` `he` `hi` `hu` `id` `it` `ja_jp` `ko` `nl` `no` `pl` `pt` `pt_br` `ro` `ru` `ru_ru` `sr` `sv` `th` `tr` `uk` `vi` `zh_cn` `zh_sg` `zh_tw`
 
-This is the internationalised translation file (.ts) of Sunny's screenshot.
+## Thanks
 
-You can use Notepad to edit, or [Qt Linguist](https://github.com/lelegard/qtlinguist-installers/releases) to translate.
+| Code | Language | Translator |
+| --- | --- | --- |
+| `pt_br` | Português Brasil | [Thiago Dalsoto](https://github.com/thiagodalsoto) |
+| `ru_ru` | Русский | [asdefasdf](https://github.com/asdefasdf) |
+| `de` | Deutsch | [Toms Photoart](https://github.com/tomsphotoart) |
+| `ja_jp` | 日本語 | [coolvitto](https://github.com/coolvitto) |
+| `zh_cn` | 简体中文 | — |
+| `zh_tw` | 繁體中文 | — |
+| `en_us` | English | — |
 
-When the text file *.ts is translated, I will merge it into the programme and release it in the next version. Subsequently, the submission of translated documents will also be optimised and more detailed programme descriptions will be improved.
+## License
 
-​                                                 <img src="https://fastly.jsdelivr.net/gh/XMuli/xmuliPic@pic/2024/202405301529987.png" width="140"/>                          <img src="https://fastly.jsdelivr.net/gh/XMuli/xmuliPic@pic/2023/202312301600058.png" width="140"/>
+MIT, see [LICENSE](LICENSE).
 
- 
+---
 
-## Languages already translated, thanks
-
-
-
-| Abbreviations | Name             | English Name        | Translator                                         |
-| ------------- | ---------------- | ------------------- | -------------------------------------------------- |
-| pt_br         | Português Brasil | Portuguese (Brazil) | [Thiago Dalsoto](https://github.com/thiagodalsoto) |
-| ru_ru         | русский          | Russian             | [asdefasdf](https://github.com/asdefasdf)          |
-| de            | Deutsch          | German              | [Toms Photoart](https://github.com/tomsphotoart)   |
-| ja_jp         | 日本語           | Japanese            | [coolvitto](https://github.com/coolvitto)          |
-| zh_cn         | 简体中文         | Simplified Chinese  | -                                                  |
-| zh_tw         | 繁体中文         | Traditional Chinese | -                                                  |
-| en_us         | English          | English             | -                                                  |
-
-
-
-Thank you all for your contributions, if you have anything you don't know, you can refer to the following already translated, or directly mention an [Issues](https://github.com/XMuli/SunnyPages/issues) or gmail contact me, I will help you to finish it.
-
-<br>
-
-## Example
-
-Translation language should be written between `<translation>` and `</translation>`.
-: <source>Licenses</source>.
-
-
-https://github.com/SunnyCapturer/translations/blob/112dae6bc7cbbd3d2753022ff77eebcabb99c33a/pt_br.ts#L7-L8
-
-https://github.com/SunnyCapturer/translations/blob/112dae6bc7cbbd3d2753022ff77eebcabb99c33a/zh_tw.ts#L7-L8
-
-https://github.com/SunnyCapturer/translations/blob/112dae6bc7cbbd3d2753022ff77eebcabb99c33a/de.ts#L7-L8
+<sub>Part of the [SunnyCapturer](https://github.com/SunnyCapturer) series by [XMuli](https://github.com/XMuli).</sub>
